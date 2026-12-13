@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — Excelia Studio</title>
+<meta name="description" content="Start a project with Excelia Studio, or reach Ridwan about a design role.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body data-page="contact">
+<main>
+<section class="page-head">
+  <div class="wrap">
+    <div class="mono rv" style="display:inline-flex;align-items:center;gap:10px"><span class="dot"></span>Taking new projects &amp; open to roles</div>
+    <h1 class="rv">Let's <span class="accent">talk.</span></h1>
+    <p class="lead rv">Tell me a little about what you need. I usually reply within a day.</p>
+  </div>
+</section>
+
+<section style="padding-bottom:clamp(60px,8vw,120px)">
+  <div class="wrap contact-grid">
+    <div class="contact-cards">
+      <a class="ccard rv" href="https://wa.link/ja0uin" target="_blank" rel="noopener"><div><small>Fastest</small><b>Chat on WhatsApp</b></div><span class="go">→</span></a>
+      <!-- TODO: replace with your real email (also in js/site.js) -->
+      <a class="ccard rv" href="mailto:hello@exceliastudio.com"><div><small>Email</small><b>hello@exceliastudio.com</b></div><span class="go">→</span></a>
+      <a class="ccard rv" href="resume.pdf" download><div><small>Hiring?</small><b>Download my résumé</b></div><span class="go">↓</span></a>
+    </div>
+
+    <form class="form rv" id="contactForm">
+      <div class="field full"><label>I'm</label>
+        <div class="choice">
+          <label><input type="radio" name="who" value="a business looking for a website" checked><span>A business needing a website</span></label>
+          <label><input type="radio" name="who" value="hiring a designer"><span>Hiring a designer</span></label>
+        </div>
+      </div>
+      <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" required autocomplete="name"></div>
+      <div class="field"><label for="f-co">Company</label><input id="f-co" name="company" autocomplete="organization"></div>
+      <div class="field full"><label>Interested in</label>
+        <div class="choice">
+          <label><input type="checkbox" name="need" value="Website"><span>Website</span></label>
+          <label><input type="checkbox" name="need" value="UI/UX"><span>UI/UX</span></label>
+          <label><input type="checkbox" name="need" value="Brand"><span>Brand</span></label>
+          <label><input type="checkbox" name="need" value="Full-time role"><span>Full-time role</span></label>
+          <label><input type="checkbox" name="need" value="Contract"><span>Contract</span></label>
+        </div>
+      </div>
+      <div class="field full"><label for="f-budget">Budget (optional)</label>
+        <select id="f-budget" name="budget"><option value="">Select a range</option><option>Under $1,000</option><option>$1,000 – $3,000</option><option>$3,000 – $7,000</option><option>$7,000+</option><option>Not sure yet</option></select>
+      </div>
+      <div class="field full"><label for="f-msg">Tell me about it</label><textarea id="f-msg" name="message" required placeholder="Your goals, timeline, links…"></textarea></div>
+      <button class="btn btn-accent magnetic" type="submit">Send message <span class="arr">→</span></button>
+      <p class="form-note">This opens an email draft to me with your answers filled in.</p>
+    </form>
+  </div>
+</section>
+</main>
+<script src="js/site.js"></script>
+</body>
+</html>

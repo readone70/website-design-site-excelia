@@ -1,0 +1,15 @@
+# Excelia Studio
+
+> Excelia Studio is the one-designer studio of Ridwan, a website and product designer. It designs websites, UI/UX for apps and platforms, and brand identities for startups and growing businesses, and Ridwan is also open to design roles.
+
+## Pages
+- [Work](https://www.exceliastudio.com/work): 12 projects across education, community, e-commerce, consulting, wellness, proptech, mobility and portfolios
+- [Native Academy case study](https://www.exceliastudio.com/work/native-academy): online African language school for diaspora children
+- [InkTribe case study](https://www.exceliastudio.com/work/inktribe): six writing programmes brought together under one community site
+- [Reydoni Tech case study](https://www.exceliastudio.com/work/reydoni-tech): gadget store with pay on delivery and order tracking
+- [Dinoberg Tech case study](https://www.exceliastudio.com/work/dinoberg-tech): tax, finance and oil & gas advisory firm
+- [Hearthub case study](https://www.exceliastudio.com/work/hearthub): website and digital identity for a counselling practice
+- [Aremu case study](https://www.exceliastudio.com/work/aremu): research portfolio for a computational linguist
+- [Services & pricing](https://www.exceliastudio.com/services): website design, UI/UX, brand identity, process and FAQ
+- [About](https://www.exceliastudio.com/about): background, experience and skills
+- [Contact](https://www.exceliastudio.com/contact)
