@@ -51,7 +51,10 @@ export default function Nav() {
         )}
         <div className="wrap">
           <Link href="/" className="logo" aria-label="Excelia Studio home">
-            <Image src="/images/excelia-logo-light.svg" alt="Excelia Studio" width={239} height={64} priority />
+            <picture>
+              <source media="(prefers-color-scheme: dark)" srcSet="/images/excelia-logo-dark.svg" />
+              <Image src="/images/excelia-logo-light.svg" alt="Excelia Studio" width={239} height={64} loading="eager" />
+            </picture>
           </Link>
           <nav className="nav-links" aria-label="Primary">
             {NAV.map((n) => (

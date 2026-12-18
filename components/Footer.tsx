@@ -77,7 +77,7 @@ export default function Footer() {
             <div className="links">
               {SOCIALS.map((s) => <a key={s.label} href={s.href} target="_blank" rel="noopener">{s.label}</a>)}
             </div>
-            <Link href="/privacy" style={{ fontSize: 13, color: "#6f6f78", marginTop: 6 }}>Privacy</Link>
+            <Link href="/privacy" style={{ fontSize: 13, color: "var(--footer-dim)", marginTop: 6 }}>Privacy</Link>
           </div>
         </div>
       </div>
